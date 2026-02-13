@@ -1,0 +1,38 @@
+# Project Artifacts (Maven/Gradle)
+/target/
+/build/
+*.jar
+*.war
+*.ear
+pom.xml.tag
+pom.xml.next
+pom.xml.bak
+pom.xml.versions
+pom.xml.releaseBackup
+
+# IDE Files
+.idea/         # IntelliJ
+.metadata/     # Eclipse
+.classpath
+.project
+.settings/
+*.iml
+*.ipr
+*.iws
+.vscode/       # VS Code
+
+# Build Cache and Logs
+.gradle/
+.m2/repository/
+logs/
+*.log
+*.log.gz
+*.log-*.gz
+
+# Environment/Sensitive Variables
+# It is recommended to use environment variables or external secret management for credentials
+# Do not commit files containing sensitive information like passwords or API keys
+.env
+env.properties
+secrets.yml
+application-dev.properties   # Or any other profile specific properties
